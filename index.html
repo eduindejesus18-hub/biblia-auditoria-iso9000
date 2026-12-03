@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblia de Auditoría — Familia ISO 9000 · Grupo 7</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-row">
+            <div>
+                <h1 class="brand">Biblia de Auditoría de Sistemas</h1>
+                <p class="subtitle">Familia ISO 9000 · ISO 9001:2015 · ISO 19011:2018 · ISO/IEC 90003:2018</p>
+            </div>
+            <div class="group-badge">
+                <span class="badge-label">Grupo</span>
+                <span class="badge-num">07</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="search-section">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Buscar por numeral, palabra clave o concepto (ej. &quot;no conformidad&quot;, &quot;9.2&quot;, &quot;trazabilidad&quot;)" autocomplete="off">
+                <button id="clearBtn" class="clear-btn" title="Limpiar búsqueda" aria-label="Limpiar">×</button>
+            </div>
+            <div class="filter-row">
+                <button class="filter-chip active" data-norma="all">Todas</button>
+                <button class="filter-chip" data-norma="ISO 9001:2015">ISO 9001</button>
+                <button class="filter-chip" data-norma="ISO 19011:2018">ISO 19011</button>
+                <button class="filter-chip" data-norma="ISO/IEC 90003:2018">ISO/IEC 90003</button>
+                <span class="result-count"><span id="count">0</span> fichas</span>
+            </div>
+        </section>
+
+        <section class="keywords-section">
+            <h2 class="section-title">Índice de palabras clave</h2>
+            <div id="keywordCloud" class="keyword-cloud"></div>
+        </section>
+
+        <section class="cards-section">
+            <div id="cardsContainer" class="cards-grid"></div>
+            <div id="emptyState" class="empty-state" hidden>
+                <p>No se encontraron fichas que coincidan con tu búsqueda.</p>
+                <button onclick="clearSearch()" class="link-btn">Limpiar búsqueda</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-row">
+                <div>
+                    <strong>Sobre este proyecto</strong>
+                    <p>Examen final — Auditoría de Sistemas (SEP078). Corporación Universitaria Empresarial de Salamanca, programa de Ingeniería de Sistemas. Docente: Mauricio Javier Bertel Domínguez.</p>
+                </div>
+                <div>
+                    <strong>Integrantes — Grupo 7</strong>
+                    <ul>
+                        <li>Mónica Tatiana Ebratt Ordoñez</li>
+                        <li>Eduin de Jesús Gándara Ariza</li>
+                    </ul>
+                </div>
+                <div>
+                    <strong>Repositorio</strong>
+                    <p><a href="https://github.com/eduindejesus18-hub/biblia-auditoria-iso9000" target="_blank" rel="noopener">github.com/eduindejesus18-hub/biblia-auditoria-iso9000</a></p>
+                    <p class="muted">Entrega: 4 de diciembre de 2026</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
