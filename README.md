@@ -6,17 +6,17 @@ Aplicación web de consulta rápida para auditores sobre la familia ISO 9000:
 - **ISO 19011:2018** — Directrices para la auditoría de sistemas de gestión
 - **ISO/IEC 90003:2018** — Aplicación de ISO 9001 al software
 
-Proyecto para la asignatura **Auditoría de Sistemas (SEP078)** — Ingeniería de Sistemas — Corporación Universitaria Empresarial de Salamanca.
+Proyecto para la asignatura **Auditoría de Sistemas (SEP078)** - Ingeniería de Sistemas - Corporación Universitaria Empresarial de Salamanca.
 
 ## Grupo 7
 
-| Integrante | Rol en el proyecto |
+| Integrantes
 |---|---|
-| Mónica Tatiana Ebratt Ordoñez | Redacción de fichas ISO 19011 y 90003, revisión técnica |
-| Eduin de Jesús Gándara Ariza | Redacción de fichas ISO 9001, desarrollo web, despliegue |
+| Ebratt Ordoñez Mónica Tatiana  | 
+| Gándara Ariza Eduin de Jesús | 
 
 **Docente:** Mauricio Javier Bertel Domínguez
-**Entrega:** 4 de diciembre de 2026
+**Entrega:** 8 de diciembre de 2026
 
 ## Demo en vivo
 
@@ -26,7 +26,7 @@ Proyecto para la asignatura **Auditoría de Sistemas (SEP078)** — Ingeniería 
 
 Como el proyecto carga `fichas.json` con `fetch`, necesita un servidor web mínimo (no se puede abrir el `index.html` con doble clic directamente por restricciones CORS en navegadores modernos).
 
-**Opción 1 — Python (recomendada, no requiere instalación):**
+**Opción 1 - Python:**
 
 ```bash
 git clone https://github.com/eduindejesus18-hub/biblia-auditoria-iso9000.git
@@ -37,13 +37,13 @@ python -m http.server 8000
 Luego abrir en el navegador: http://localhost:8000
 
 **Opción 2 — VSCode + Live Server:**
-Abrir la carpeta en VSCode, instalar la extensión *Live Server* y hacer clic derecho sobre `index.html` → *Open with Live Server*.
+Abrir la carpeta en VSCode, instalar la extensión *Live Server* y hacer clic derecho sobre `index.html`: *Open with Live Server*.
 
 **Opción 3 — Ya desplegado en GitHub Pages:** usar el enlace de arriba.
 
 ## Stack técnico
 
-Decidimos un stack sin dependencias para garantizar que la app arranque sin fallos el día de la sustentación:
+Decidimos un stack sin dependencias para garantizar que la app arranque sin fallos:
 
 - HTML5 + CSS3 vanilla
 - JavaScript sin frameworks
@@ -84,17 +84,4 @@ biblia-auditoria-iso9000/
 
 Cada ficha incluye los **5 campos obligatorios** de la rúbrica: Numeral, Objetivo, Evidencia esperada, Prueba/técnica recomendada y Riesgo asociado.
 
-## Decisiones de diseño
 
-- **Fichas cortas y accionables:** evitamos copiar texto literal de la norma. Redactamos en voz propia pensando en lo que realmente necesita ver un auditor en campo.
-- **Paleta por norma:** cada norma tiene un color distintivo (verde azulado, ámbar, púrpura) para orientar visualmente al auditor sin saturar.
-- **Tipografía neutra** y sin iconografía decorativa — el foco es el contenido.
-- **Sin modales ni pop-ups:** todo el contenido es visible en el mismo scroll para no interrumpir la consulta.
-
-## Licencia
-
-Material académico. Uso libre para fines educativos.
-
----
-
-*Este README se actualizó el 3 de diciembre de 2026.*
